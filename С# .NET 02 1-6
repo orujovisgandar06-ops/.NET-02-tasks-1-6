@@ -1,0 +1,203 @@
+Console.OutputEncoding = System.Text.Encoding.UTF8;
+Console.InputEncoding = System.Text.Encoding.UTF8;
+
+/*
+1 задание
+
+Console.WriteLine("Введите число от 1 до 100: ");
+
+int number = int.Parse(Console.ReadLine());
+
+if (number < 1 || number > 100)
+{
+    Console.WriteLine("Ошибка: должно быть число в диапазоне от 1 до 100");
+}
+else if (number % 3 == 0 && number % 5 == 0)
+{
+    Console.WriteLine("Fizz Buzz");
+}
+else if (number % 3 == 0)
+{
+    Console.WriteLine("Fizz");
+}
+else if (number % 5 == 0)
+{
+    Console.WriteLine("Buzz");
+}
+else
+{
+    Console.WriteLine(number);
+}
+*/
+
+/*
+2 задание
+
+Console.WriteLine("Введите первое число: ");
+int number1 = int.Parse(Console.ReadLine());
+
+Console.WriteLine("Введите второе число (процент от первого): ");
+int number2 = int.Parse(Console.ReadLine());
+
+int result = number2 * number1 / 100;
+Console.WriteLine($"Наш результат: {result}");
+*/
+
+/*
+3 задание
+
+Console.WriteLine("Введите первое число: ");
+int number1 = int.Parse(Console.ReadLine());
+
+Console.WriteLine("Введите второе число: ");
+int number2 = int.Parse(Console.ReadLine());
+
+Console.WriteLine("Введите третье число: ");
+int number3 = int.Parse(Console.ReadLine());
+
+Console.WriteLine("Введите четвёртое число: ");
+int number4 = int.Parse(Console.ReadLine());
+
+int result = number1 * 1000 + number2 * 100 + number3 * 10 + number4;
+Console.WriteLine($"Наш результат: {result} ");
+*/
+
+/*
+4 задание
+
+Console.WriteLine("Введите шестизначное число: ");
+int number = int.Parse(Console.ReadLine());
+
+if (number < 100000 || number > 999999)
+{
+    Console.WriteLine("Ошибка: число должно быть шестизначным");
+}
+else
+{
+    Console.WriteLine("Введите первый номер разряда: ");
+    int position1 = int.Parse(Console.ReadLine());
+
+    Console.WriteLine("Введите второй номер разряда: ");
+    int position2 = int.Parse(Console.ReadLine());
+
+    int number1 = number / 100000;
+    int number2 = number / 10000 % 10;
+    int number3 = number / 1000 % 10;
+    int number4 = number / 100 % 10;
+    int number5 = number / 10 % 10;
+    int number6 = number % 10;
+
+    int temp1 = 0;
+    int temp2 = 0;
+
+    if (position1 == 1)
+        temp1 = number1;
+    else if (position1 == 2)
+        temp1 = number2;
+    else if (position1 == 3)
+        temp1 = number3;
+    else if (position1 == 4)
+        temp1 = number4;
+    else if (position1 == 5)
+        temp1 = number5;
+    else if (position1 == 6)
+        temp1 = number6;
+
+    if (position2 == 1)
+        temp2 = number1;
+    else if (position2 == 2)
+        temp2 = number2;
+    else if (position2 == 3)
+        temp2 = number3;
+    else if (position2 == 4)
+        temp2 = number4;
+    else if (position2 == 5)
+        temp2 = number5;
+    else if (position2 == 6)
+        temp2 = number6;
+
+    if (position1 == 1)
+        number1 = temp2;
+    else if (position1 == 2)
+        number2 = temp2;
+    else if (position1 == 3)
+        number3 = temp2;
+    else if (position1 == 4)
+        number4 = temp2;
+    else if (position1 == 5)
+        number5 = temp2;
+    else if (position1 == 6)
+        number6 = temp2;
+
+    if (position2 == 1)
+        number1 = temp1;
+    else if (position2 == 2)
+        number2 = temp1;
+    else if (position2 == 3)
+        number3 = temp1;
+    else if (position2 == 4)
+        number4 = temp1;
+    else if (position2 == 5)
+        number5 = temp1;
+    else if (position2 == 6)
+        number6 = temp1;
+
+    int result = number1 * 100000 + number2 * 10000 + number3 * 1000 + number4 * 100 + number5 * 10 + number6;
+
+    Console.WriteLine($"Результат: {result}");
+}
+*/
+
+/*
+5 задание
+
+Console.WriteLine("Введите температуру: ");
+double temperature = double.Parse(Console.ReadLine());
+
+Console.WriteLine("1: C ---> F");
+Console.WriteLine("2: F ---> C");
+
+int choice = int.Parse(Console.ReadLine());
+
+if (choice == 1)
+{
+    double result = temperature * 9 / 5 + 32;
+    Console.WriteLine($"Температура в F: {result}");
+}
+else if (choice == 2)
+{
+    double result = (temperature - 32) * 5 / 9;
+    Console.WriteLine($"Температура в C: {result}");
+}
+else
+{
+    Console.WriteLine("Ошибка: неверный выбор");
+}
+*/
+
+/*
+6 задание
+
+Console.WriteLine("Начало диапазона: ");
+int start = int.Parse(Console.ReadLine());
+
+Console.WriteLine("Конец диапазона: ");
+int end = int.Parse(Console.ReadLine());
+
+if (start > end)
+{
+    int temp = start;
+    start = end;
+    end = temp;
+}
+
+Console.WriteLine("Четные числа в диапазоне:");
+
+for (int i = start; i <= end; i++)
+{
+    if (i % 2 == 0)
+    {
+        Console.WriteLine(i);
+    }
+}
+*/
